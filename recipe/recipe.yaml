@@ -32,7 +32,6 @@ requirements:
     - root_base
     - libboost-devel
     - eigen
-    - vdt
   run:
     - python
     - pandas
