@@ -13,7 +13,7 @@ source:
   target_directory: HiggsAnalysis/CombinedLimit
 
 build:
-  number: 0
+  number: 1
   skip: win
 
 requirements:
@@ -32,7 +32,6 @@ requirements:
     - root_base
     - libboost-devel
     - eigen
-    - vdt
   run:
     - python
     - pandas
